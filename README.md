@@ -1,5 +1,10 @@
 ## Hi there 👋
 
+Currently a Computing Student of the UCM
+
+I know C++ and Java better than myself
+
+Currently game developer, competitive programmer and profesional chess player (almost)
 <!--
 **helvega/helvega** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
